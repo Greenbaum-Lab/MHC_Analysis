@@ -1,0 +1,2 @@
+﻿target_region,chromosome,start_1based,end_1based,length_bp,sample_count,PASS_polymorphic_SNPs,matching_lower_bound,matching_upper_bound,eligible_windows,matched_controls
+MHCII,chr6,32439887,33131343,691457,929,33218,29897,36539,4140,14

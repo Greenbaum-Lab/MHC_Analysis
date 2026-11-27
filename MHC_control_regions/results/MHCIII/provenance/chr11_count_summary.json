@@ -1,0 +1,27 @@
+{
+  "chromosome": "chr11",
+  "input_file": "D:\\HGDP\\hgdp_wgs.20190516.full.chr11.vcf.gz",
+  "input_size_bytes": 15665145565,
+  "reference": "GRCh38_full_analysis_set_plus_decoy_hla.fa",
+  "chromosome_length_bp": 135086622,
+  "sample_count": 929,
+  "sample_ids_sha256": "f34fd01418d7bd64dd838b6cf66cabc7fefde709c6fc1897f612a543c54c7244",
+  "records": {
+    "records_scanned": 3641107,
+    "pass_snp_records": 3140734,
+    "audited_records": 100
+  },
+  "filter_record_counts": {
+    "PASS": 3455898,
+    "ExcHet;LOW_VQSLOD": 6090,
+    "LOW_VQSLOD": 171045,
+    "ExcHet": 8074
+  },
+  "site_counts": {
+    "pass_snp_sites": 3140734,
+    "polymorphic_snp_sites": 3140734,
+    "polymorphic_snp_sites_high_call": 2873878,
+    "biallelic_polymorphic_snp_sites": 3106229
+  },
+  "elapsed_seconds": 196.23
+}

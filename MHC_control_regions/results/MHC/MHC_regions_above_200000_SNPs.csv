@@ -1,0 +1,4 @@
+﻿chromosome,start_1based,end_1based,length_bp,full_length,pass_snp_sites,polymorphic_snp_sites,polymorphic_snp_sites_high_call,biallelic_polymorphic_snp_sites,polymorphic_snps_per_Mb,region_id,overlaps_MHC,eligible_full_length_nonMHC,pct_difference_from_MHC_PASS,similar_PASS,pct_difference_from_MHC_high_call,similar_high_call
+chr1,119290993,124261450,4970458,True,322690,322690,35765,299533,64921.5826791012,chr1:119290993-124261450,False,True,128.87276,False,-67.39388,False
+chr8,1,4970458,4970458,True,216891,216891,193819,212309,43636.01905498447,chr8:1-4970458,False,True,53.83322,False,76.70028,False
+chr13,14911375,19881832,4970458,True,229463,229463,41178,218471,46165.363433309365,chr13:14911375-19881832,False,True,62.7501,False,-62.45897,False

@@ -1,0 +1,775 @@
+{
+  "status": "complete",
+  "started_utc": "2026-11-25T12:36:01.214516+00:00",
+  "python_version": "3.15.0",
+  "packages": {
+    "numpy": "2.5.4",
+    "matplotlib": "3.11.2"
+  },
+  "target_region": "MHCIII",
+  "genome_build": "GRCh38",
+  "chromosome": "chr6",
+  "start_1based": 31518977,
+  "end_1based": 32407181,
+  "length_bp": 888205,
+  "chromosomes": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22"
+  ],
+  "expected_samples": 929,
+  "SNP_tolerance": 0.1,
+  "selection_column": "polymorphic_snp_sites",
+  "selection_rule": "Unique PASS pure A/C/G/T SNP positions with at least two observed cohort alleles; multiallelic positions counted once.",
+  "window_rule": "Non-overlapping windows from chromosome position 1; incomplete terminal and whole-MHC-overlapping windows excluded.",
+  "high_call_column": "Additional 95% called-allele diagnostic, excluded from the control-selection rule.",
+  "VCF_files": [
+    {
+      "path": "D:\\HGDP\\hgdp_wgs.20190516.full.chr1.vcf.gz",
+      "size_bytes": 27907463871,
+      "modified_ns": 1792127232000000000
+    },
+    {
+      "path": "D:\\HGDP\\hgdp_wgs.20190516.full.chr2.vcf.gz",
+      "size_bytes": 27661917433,
+      "modified_ns": 1792134608000000000
+    },
+    {
+      "path": "D:\\HGDP\\hgdp_wgs.20190516.full.chr3.vcf.gz",
+      "size_bytes": 22889300762,
+      "modified_ns": 1792140462000000000
+    },
+    {
+      "path": "D:\\HGDP\\hgdp_wgs.20190516.full.chr4.vcf.gz",
+      "size_bytes": 22379761596,
+      "modified_ns": 1792146356000000000
+    },
+    {
+      "path": "D:\\HGDP\\hgdp_wgs.20190516.full.chr5.vcf.gz",
+      "size_bytes": 20645664784,
+      "modified_ns": 1792151792000000000
+    },
+    {
+      "path": "D:\\HGDP\\hgdp_wgs.20190516.full.chr6.vcf.gz",
+      "size_bytes": 19705619256,
+      "modified_ns": 1792291608000000000
+    },
+    {
+      "path": "D:\\HGDP\\hgdp_wgs.20190516.full.chr7.vcf.gz",
+      "size_bytes": 19315191965,
+      "modified_ns": 1792296652000000000
+    },
+    {
+      "path": "D:\\HGDP\\hgdp_wgs.20190516.full.chr8.vcf.gz",
+      "size_bytes": 17548528923,
+      "modified_ns": 1792301124000000000
+    },
+    {
+      "path": "D:\\HGDP\\hgdp_wgs.20190516.full.chr9.vcf.gz",
+      "size_bytes": 14898290410,
+      "modified_ns": 1792304930000000000
+    },
+    {
+      "path": "D:\\HGDP\\hgdp_wgs.20190516.full.chr10.vcf.gz",
+      "size_bytes": 16409433136,
+      "modified_ns": 1792309086000000000
+    },
+    {
+      "path": "D:\\HGDP\\hgdp_wgs.20190516.full.chr11.vcf.gz",
+      "size_bytes": 15665145565,
+      "modified_ns": 1792313124000000000
+    },
+    {
+      "path": "D:\\HGDP\\hgdp_wgs.20190516.full.chr12.vcf.gz",
+      "size_bytes": 15630285333,
+      "modified_ns": 1792317142000000000
+    },
+    {
+      "path": "D:\\HGDP\\hgdp_wgs.20190516.full.chr13.vcf.gz",
+      "size_bytes": 12160879725,
+      "modified_ns": 1792320240000000000
+    },
+    {
+      "path": "D:\\HGDP\\hgdp_wgs.20190516.full.chr14.vcf.gz",
+      "size_bytes": 10554011455,
+      "modified_ns": 1792322920000000000
+    },
+    {
+      "path": "D:\\HGDP\\hgdp_wgs.20190516.full.chr15.vcf.gz",
+      "size_bytes": 9778729375,
+      "modified_ns": 1792325440000000000
+    },
+    {
+      "path": "D:\\HGDP\\hgdp_wgs.20190516.full.chr16.vcf.gz",
+      "size_bytes": 11051319905,
+      "modified_ns": 1792328332000000000
+    },
+    {
+      "path": "D:\\HGDP\\hgdp_wgs.20190516.full.chr17.vcf.gz",
+      "size_bytes": 10129075633,
+      "modified_ns": 1792330918000000000
+    },
+    {
+      "path": "D:\\HGDP\\hgdp_wgs.20190516.full.chr18.vcf.gz",
+      "size_bytes": 9132334768,
+      "modified_ns": 1792333264000000000
+    },
+    {
+      "path": "D:\\HGDP\\hgdp_wgs.20190516.full.chr19.vcf.gz",
+      "size_bytes": 8351915830,
+      "modified_ns": 1792335462000000000
+    },
+    {
+      "path": "D:\\HGDP\\hgdp_wgs.20190516.full.chr20.vcf.gz",
+      "size_bytes": 8239496788,
+      "modified_ns": 1792337552000000000
+    },
+    {
+      "path": "D:\\HGDP\\hgdp_wgs.20190516.full.chr21.vcf.gz",
+      "size_bytes": 4902591920,
+      "modified_ns": 1792338828000000000
+    },
+    {
+      "path": "D:\\HGDP\\hgdp_wgs.20190516.full.chr22.vcf.gz",
+      "size_bytes": 5483383004,
+      "modified_ns": 1792119398000000000
+    }
+  ],
+  "VCF_identity_note": "Input path, size and modification time are recorded. Whole-file VCF SHA256 hashes are not calculated.",
+  "scripts_sha256": {
+    "count_genome_windows.py": "49b99bfaf6123f62576fda85aba2c1af2cce3b6622079b356c4d9a9eb75b6520",
+    "match_MHC_controls.py": "5bfcdf66bb2a70da5a0bbf138a91d2be96fc8c29fa5547691546db1ddb79b36a",
+    "plot_MHC_SNP_counts.py": "d8aa106cfed5e87239cd59fab5c609d88b28dc3e7d23195faac1889a07a99ccc",
+    "run_control_selection.py": "a4410880e4691b091a9ba739f44f868c873a41def38d18b95e7d21bd9fa08a4b"
+  },
+  "finished_utc": "2026-11-25T13:46:02.684091+00:00",
+  "target": {
+    "target_region": "MHCIII",
+    "chromosome": "chr6",
+    "start_1based": 31518977,
+    "end_1based": 32407181,
+    "length_bp": 888205,
+    "sample_count": 929,
+    "PASS_polymorphic_SNPs": 17628,
+    "matching_lower_bound": 15866,
+    "matching_upper_bound": 19390,
+    "eligible_windows": 3220,
+    "matched_controls": 1086
+  },
+  "regions_above_200000": 0,
+  "chromosome_summaries": [
+    {
+      "chromosome": "chr1",
+      "input_file": "D:\\HGDP\\hgdp_wgs.20190516.full.chr1.vcf.gz",
+      "input_size_bytes": 27907463871,
+      "reference": "GRCh38_full_analysis_set_plus_decoy_hla.fa",
+      "chromosome_length_bp": 248956422,
+      "sample_count": 929,
+      "sample_ids_sha256": "f34fd01418d7bd64dd838b6cf66cabc7fefde709c6fc1897f612a543c54c7244",
+      "records": {
+        "records_scanned": 6330165,
+        "pass_snp_records": 5359981,
+        "audited_records": 100
+      },
+      "filter_record_counts": {
+        "LOW_VQSLOD": 379972,
+        "PASS": 5905942,
+        "ExcHet": 20692,
+        "ExcHet;LOW_VQSLOD": 23559
+      },
+      "site_counts": {
+        "pass_snp_sites": 5359981,
+        "polymorphic_snp_sites": 5359981,
+        "polymorphic_snp_sites_high_call": 4602467,
+        "biallelic_polymorphic_snp_sites": 5279503
+      },
+      "elapsed_seconds": 348.63
+    },
+    {
+      "chromosome": "chr2",
+      "input_file": "D:\\HGDP\\hgdp_wgs.20190516.full.chr2.vcf.gz",
+      "input_size_bytes": 27661917433,
+      "reference": "GRCh38_full_analysis_set_plus_decoy_hla.fa",
+      "chromosome_length_bp": 242193529,
+      "sample_count": 929,
+      "sample_ids_sha256": "f34fd01418d7bd64dd838b6cf66cabc7fefde709c6fc1897f612a543c54c7244",
+      "records": {
+        "records_scanned": 6387900,
+        "pass_snp_records": 5486231,
+        "audited_records": 100
+      },
+      "filter_record_counts": {
+        "LOW_VQSLOD": 301781,
+        "PASS": 6057101,
+        "ExcHet": 13166,
+        "ExcHet;LOW_VQSLOD": 15852
+      },
+      "site_counts": {
+        "pass_snp_sites": 5486231,
+        "polymorphic_snp_sites": 5486231,
+        "polymorphic_snp_sites_high_call": 5010247,
+        "biallelic_polymorphic_snp_sites": 5424929
+      },
+      "elapsed_seconds": 344.13
+    },
+    {
+      "chromosome": "chr3",
+      "input_file": "D:\\HGDP\\hgdp_wgs.20190516.full.chr3.vcf.gz",
+      "input_size_bytes": 22889300762,
+      "reference": "GRCh38_full_analysis_set_plus_decoy_hla.fa",
+      "chromosome_length_bp": 198295559,
+      "sample_count": 929,
+      "sample_ids_sha256": "f34fd01418d7bd64dd838b6cf66cabc7fefde709c6fc1897f612a543c54c7244",
+      "records": {
+        "records_scanned": 5264762,
+        "pass_snp_records": 4537494,
+        "audited_records": 100
+      },
+      "filter_record_counts": {
+        "PASS": 5006921,
+        "LOW_VQSLOD": 233814,
+        "ExcHet": 11546,
+        "ExcHet;LOW_VQSLOD": 12481
+      },
+      "site_counts": {
+        "pass_snp_sites": 4537494,
+        "polymorphic_snp_sites": 4537494,
+        "polymorphic_snp_sites_high_call": 4206888,
+        "biallelic_polymorphic_snp_sites": 4486656
+      },
+      "elapsed_seconds": 282.82
+    },
+    {
+      "chromosome": "chr4",
+      "input_file": "D:\\HGDP\\hgdp_wgs.20190516.full.chr4.vcf.gz",
+      "input_size_bytes": 22379761596,
+      "reference": "GRCh38_full_analysis_set_plus_decoy_hla.fa",
+      "chromosome_length_bp": 190214555,
+      "sample_count": 929,
+      "sample_ids_sha256": "f34fd01418d7bd64dd838b6cf66cabc7fefde709c6fc1897f612a543c54c7244",
+      "records": {
+        "records_scanned": 5152732,
+        "pass_snp_records": 4445325,
+        "audited_records": 100
+      },
+      "filter_record_counts": {
+        "PASS": 4914415,
+        "LOW_VQSLOD": 218844,
+        "ExcHet;LOW_VQSLOD": 8481,
+        "ExcHet": 10992
+      },
+      "site_counts": {
+        "pass_snp_sites": 4445325,
+        "polymorphic_snp_sites": 4445325,
+        "polymorphic_snp_sites_high_call": 4146062,
+        "biallelic_polymorphic_snp_sites": 4395623
+      },
+      "elapsed_seconds": 296.83
+    },
+    {
+      "chromosome": "chr5",
+      "input_file": "D:\\HGDP\\hgdp_wgs.20190516.full.chr5.vcf.gz",
+      "input_size_bytes": 20645664784,
+      "reference": "GRCh38_full_analysis_set_plus_decoy_hla.fa",
+      "chromosome_length_bp": 181538259,
+      "sample_count": 929,
+      "sample_ids_sha256": "f34fd01418d7bd64dd838b6cf66cabc7fefde709c6fc1897f612a543c54c7244",
+      "records": {
+        "records_scanned": 4782993,
+        "pass_snp_records": 4128257,
+        "audited_records": 100
+      },
+      "filter_record_counts": {
+        "LOW_VQSLOD": 210666,
+        "PASS": 4555114,
+        "ExcHet;LOW_VQSLOD": 8383,
+        "ExcHet": 8830
+      },
+      "site_counts": {
+        "pass_snp_sites": 4128257,
+        "polymorphic_snp_sites": 4128257,
+        "polymorphic_snp_sites_high_call": 3826555,
+        "biallelic_polymorphic_snp_sites": 4083273
+      },
+      "elapsed_seconds": 287.45
+    },
+    {
+      "chromosome": "chr6",
+      "input_file": "D:\\HGDP\\hgdp_wgs.20190516.full.chr6.vcf.gz",
+      "input_size_bytes": 19705619256,
+      "reference": "GRCh38_full_analysis_set_plus_decoy_hla.fa",
+      "chromosome_length_bp": 170805979,
+      "sample_count": 929,
+      "sample_ids_sha256": "f34fd01418d7bd64dd838b6cf66cabc7fefde709c6fc1897f612a543c54c7244",
+      "records": {
+        "records_scanned": 4495706,
+        "pass_snp_records": 3861327,
+        "audited_records": 100
+      },
+      "filter_record_counts": {
+        "PASS": 4287701,
+        "LOW_VQSLOD": 192229,
+        "ExcHet;LOW_VQSLOD": 5368,
+        "ExcHet": 10408
+      },
+      "site_counts": {
+        "pass_snp_sites": 3861327,
+        "polymorphic_snp_sites": 3861327,
+        "polymorphic_snp_sites_high_call": 3616226,
+        "biallelic_polymorphic_snp_sites": 3821294
+      },
+      "elapsed_seconds": 260.16
+    },
+    {
+      "chromosome": "chr7",
+      "input_file": "D:\\HGDP\\hgdp_wgs.20190516.full.chr7.vcf.gz",
+      "input_size_bytes": 19315191965,
+      "reference": "GRCh38_full_analysis_set_plus_decoy_hla.fa",
+      "chromosome_length_bp": 159345973,
+      "sample_count": 929,
+      "sample_ids_sha256": "f34fd01418d7bd64dd838b6cf66cabc7fefde709c6fc1897f612a543c54c7244",
+      "records": {
+        "records_scanned": 4381365,
+        "pass_snp_records": 3730755,
+        "audited_records": 100
+      },
+      "filter_record_counts": {
+        "PASS": 4130885,
+        "LOW_VQSLOD": 219744,
+        "ExcHet": 14378,
+        "ExcHet;LOW_VQSLOD": 16358
+      },
+      "site_counts": {
+        "pass_snp_sites": 3730755,
+        "polymorphic_snp_sites": 3730755,
+        "polymorphic_snp_sites_high_call": 3401054,
+        "biallelic_polymorphic_snp_sites": 3688480
+      },
+      "elapsed_seconds": 238.94
+    },
+    {
+      "chromosome": "chr8",
+      "input_file": "D:\\HGDP\\hgdp_wgs.20190516.full.chr8.vcf.gz",
+      "input_size_bytes": 17548528923,
+      "reference": "GRCh38_full_analysis_set_plus_decoy_hla.fa",
+      "chromosome_length_bp": 145138636,
+      "sample_count": 929,
+      "sample_ids_sha256": "f34fd01418d7bd64dd838b6cf66cabc7fefde709c6fc1897f612a543c54c7244",
+      "records": {
+        "records_scanned": 4068606,
+        "pass_snp_records": 3545140,
+        "audited_records": 100
+      },
+      "filter_record_counts": {
+        "PASS": 3892161,
+        "LOW_VQSLOD": 164487,
+        "ExcHet;LOW_VQSLOD": 4196,
+        "ExcHet": 7762
+      },
+      "site_counts": {
+        "pass_snp_sites": 3545140,
+        "polymorphic_snp_sites": 3545140,
+        "polymorphic_snp_sites_high_call": 3295205,
+        "biallelic_polymorphic_snp_sites": 3504015
+      },
+      "elapsed_seconds": 217.97
+    },
+    {
+      "chromosome": "chr9",
+      "input_file": "D:\\HGDP\\hgdp_wgs.20190516.full.chr9.vcf.gz",
+      "input_size_bytes": 14898290410,
+      "reference": "GRCh38_full_analysis_set_plus_decoy_hla.fa",
+      "chromosome_length_bp": 138394717,
+      "sample_count": 929,
+      "sample_ids_sha256": "f34fd01418d7bd64dd838b6cf66cabc7fefde709c6fc1897f612a543c54c7244",
+      "records": {
+        "records_scanned": 3424990,
+        "pass_snp_records": 2917112,
+        "audited_records": 100
+      },
+      "filter_record_counts": {
+        "LOW_VQSLOD": 184729,
+        "PASS": 3203776,
+        "ExcHet;LOW_VQSLOD": 21134,
+        "ExcHet": 15351
+      },
+      "site_counts": {
+        "pass_snp_sites": 2917112,
+        "polymorphic_snp_sites": 2917112,
+        "polymorphic_snp_sites_high_call": 2564950,
+        "biallelic_polymorphic_snp_sites": 2883737
+      },
+      "elapsed_seconds": 184.35
+    },
+    {
+      "chromosome": "chr10",
+      "input_file": "D:\\HGDP\\hgdp_wgs.20190516.full.chr10.vcf.gz",
+      "input_size_bytes": 16409433136,
+      "reference": "GRCh38_full_analysis_set_plus_decoy_hla.fa",
+      "chromosome_length_bp": 133797422,
+      "sample_count": 929,
+      "sample_ids_sha256": "f34fd01418d7bd64dd838b6cf66cabc7fefde709c6fc1897f612a543c54c7244",
+      "records": {
+        "records_scanned": 3704986,
+        "pass_snp_records": 3158218,
+        "audited_records": 100
+      },
+      "filter_record_counts": {
+        "LOW_VQSLOD": 190334,
+        "PASS": 3490369,
+        "ExcHet": 11911,
+        "ExcHet;LOW_VQSLOD": 12372
+      },
+      "site_counts": {
+        "pass_snp_sites": 3158218,
+        "polymorphic_snp_sites": 3158218,
+        "polymorphic_snp_sites_high_call": 2857951,
+        "biallelic_polymorphic_snp_sites": 3119860
+      },
+      "elapsed_seconds": 202.07
+    },
+    {
+      "chromosome": "chr11",
+      "input_file": "D:\\HGDP\\hgdp_wgs.20190516.full.chr11.vcf.gz",
+      "input_size_bytes": 15665145565,
+      "reference": "GRCh38_full_analysis_set_plus_decoy_hla.fa",
+      "chromosome_length_bp": 135086622,
+      "sample_count": 929,
+      "sample_ids_sha256": "f34fd01418d7bd64dd838b6cf66cabc7fefde709c6fc1897f612a543c54c7244",
+      "records": {
+        "records_scanned": 3641107,
+        "pass_snp_records": 3140734,
+        "audited_records": 100
+      },
+      "filter_record_counts": {
+        "PASS": 3455898,
+        "ExcHet;LOW_VQSLOD": 6090,
+        "LOW_VQSLOD": 171045,
+        "ExcHet": 8074
+      },
+      "site_counts": {
+        "pass_snp_sites": 3140734,
+        "polymorphic_snp_sites": 3140734,
+        "polymorphic_snp_sites_high_call": 2873878,
+        "biallelic_polymorphic_snp_sites": 3106229
+      },
+      "elapsed_seconds": 196.23
+    },
+    {
+      "chromosome": "chr12",
+      "input_file": "D:\\HGDP\\hgdp_wgs.20190516.full.chr12.vcf.gz",
+      "input_size_bytes": 15630285333,
+      "reference": "GRCh38_full_analysis_set_plus_decoy_hla.fa",
+      "chromosome_length_bp": 133275309,
+      "sample_count": 929,
+      "sample_ids_sha256": "f34fd01418d7bd64dd838b6cf66cabc7fefde709c6fc1897f612a543c54c7244",
+      "records": {
+        "records_scanned": 3554651,
+        "pass_snp_records": 3030423,
+        "audited_records": 100
+      },
+      "filter_record_counts": {
+        "LOW_VQSLOD": 178635,
+        "PASS": 3360227,
+        "ExcHet": 8841,
+        "ExcHet;LOW_VQSLOD": 6948
+      },
+      "site_counts": {
+        "pass_snp_sites": 3030423,
+        "polymorphic_snp_sites": 3030423,
+        "polymorphic_snp_sites_high_call": 2737552,
+        "biallelic_polymorphic_snp_sites": 2996190
+      },
+      "elapsed_seconds": 194.46
+    },
+    {
+      "chromosome": "chr13",
+      "input_file": "D:\\HGDP\\hgdp_wgs.20190516.full.chr13.vcf.gz",
+      "input_size_bytes": 12160879725,
+      "reference": "GRCh38_full_analysis_set_plus_decoy_hla.fa",
+      "chromosome_length_bp": 114364328,
+      "sample_count": 929,
+      "sample_ids_sha256": "f34fd01418d7bd64dd838b6cf66cabc7fefde709c6fc1897f612a543c54c7244",
+      "records": {
+        "records_scanned": 2813331,
+        "pass_snp_records": 2373445,
+        "audited_records": 100
+      },
+      "filter_record_counts": {
+        "LOW_VQSLOD": 173207,
+        "PASS": 2618399,
+        "ExcHet;LOW_VQSLOD": 13860,
+        "ExcHet": 7865
+      },
+      "site_counts": {
+        "pass_snp_sites": 2373445,
+        "polymorphic_snp_sites": 2373445,
+        "polymorphic_snp_sites_high_call": 2067011,
+        "biallelic_polymorphic_snp_sites": 2341542
+      },
+      "elapsed_seconds": 151.66
+    },
+    {
+      "chromosome": "chr14",
+      "input_file": "D:\\HGDP\\hgdp_wgs.20190516.full.chr14.vcf.gz",
+      "input_size_bytes": 10554011455,
+      "reference": "GRCh38_full_analysis_set_plus_decoy_hla.fa",
+      "chromosome_length_bp": 107043718,
+      "sample_count": 929,
+      "sample_ids_sha256": "f34fd01418d7bd64dd838b6cf66cabc7fefde709c6fc1897f612a543c54c7244",
+      "records": {
+        "records_scanned": 2400086,
+        "pass_snp_records": 2055566,
+        "audited_records": 100
+      },
+      "filter_record_counts": {
+        "PASS": 2276794,
+        "ExcHet": 6760,
+        "LOW_VQSLOD": 111946,
+        "ExcHet;LOW_VQSLOD": 4586
+      },
+      "site_counts": {
+        "pass_snp_sites": 2055566,
+        "polymorphic_snp_sites": 2055566,
+        "polymorphic_snp_sites_high_call": 1863574,
+        "biallelic_polymorphic_snp_sites": 2030567
+      },
+      "elapsed_seconds": 130.67
+    },
+    {
+      "chromosome": "chr15",
+      "input_file": "D:\\HGDP\\hgdp_wgs.20190516.full.chr15.vcf.gz",
+      "input_size_bytes": 9778729375,
+      "reference": "GRCh38_full_analysis_set_plus_decoy_hla.fa",
+      "chromosome_length_bp": 101991189,
+      "sample_count": 929,
+      "sample_ids_sha256": "f34fd01418d7bd64dd838b6cf66cabc7fefde709c6fc1897f612a543c54c7244",
+      "records": {
+        "records_scanned": 2223509,
+        "pass_snp_records": 1890104,
+        "audited_records": 100
+      },
+      "filter_record_counts": {
+        "LOW_VQSLOD": 116381,
+        "PASS": 2091544,
+        "ExcHet": 9581,
+        "ExcHet;LOW_VQSLOD": 6003
+      },
+      "site_counts": {
+        "pass_snp_sites": 1890104,
+        "polymorphic_snp_sites": 1890104,
+        "polymorphic_snp_sites_high_call": 1679963,
+        "biallelic_polymorphic_snp_sites": 1869696
+      },
+      "elapsed_seconds": 120.74
+    },
+    {
+      "chromosome": "chr16",
+      "input_file": "D:\\HGDP\\hgdp_wgs.20190516.full.chr16.vcf.gz",
+      "input_size_bytes": 11051319905,
+      "reference": "GRCh38_full_analysis_set_plus_decoy_hla.fa",
+      "chromosome_length_bp": 90338345,
+      "sample_count": 929,
+      "sample_ids_sha256": "f34fd01418d7bd64dd838b6cf66cabc7fefde709c6fc1897f612a543c54c7244",
+      "records": {
+        "records_scanned": 2483073,
+        "pass_snp_records": 2127068,
+        "audited_records": 100
+      },
+      "filter_record_counts": {
+        "PASS": 2333681,
+        "LOW_VQSLOD": 132042,
+        "ExcHet;LOW_VQSLOD": 10008,
+        "ExcHet": 7342
+      },
+      "site_counts": {
+        "pass_snp_sites": 2127068,
+        "polymorphic_snp_sites": 2127068,
+        "polymorphic_snp_sites_high_call": 1893531,
+        "biallelic_polymorphic_snp_sites": 2098612
+      },
+      "elapsed_seconds": 136.01
+    },
+    {
+      "chromosome": "chr17",
+      "input_file": "D:\\HGDP\\hgdp_wgs.20190516.full.chr17.vcf.gz",
+      "input_size_bytes": 10129075633,
+      "reference": "GRCh38_full_analysis_set_plus_decoy_hla.fa",
+      "chromosome_length_bp": 83257441,
+      "sample_count": 929,
+      "sample_ids_sha256": "f34fd01418d7bd64dd838b6cf66cabc7fefde709c6fc1897f612a543c54c7244",
+      "records": {
+        "records_scanned": 2221758,
+        "pass_snp_records": 1849477,
+        "audited_records": 100
+      },
+      "filter_record_counts": {
+        "PASS": 2063391,
+        "LOW_VQSLOD": 138262,
+        "ExcHet;LOW_VQSLOD": 12989,
+        "ExcHet": 7116
+      },
+      "site_counts": {
+        "pass_snp_sites": 1849477,
+        "polymorphic_snp_sites": 1849477,
+        "polymorphic_snp_sites_high_call": 1618245,
+        "biallelic_polymorphic_snp_sites": 1829227
+      },
+      "elapsed_seconds": 123.37
+    },
+    {
+      "chromosome": "chr18",
+      "input_file": "D:\\HGDP\\hgdp_wgs.20190516.full.chr18.vcf.gz",
+      "input_size_bytes": 9132334768,
+      "reference": "GRCh38_full_analysis_set_plus_decoy_hla.fa",
+      "chromosome_length_bp": 80373285,
+      "sample_count": 929,
+      "sample_ids_sha256": "f34fd01418d7bd64dd838b6cf66cabc7fefde709c6fc1897f612a543c54c7244",
+      "records": {
+        "records_scanned": 2127418,
+        "pass_snp_records": 1828994,
+        "audited_records": 100
+      },
+      "filter_record_counts": {
+        "PASS": 2017074,
+        "LOW_VQSLOD": 100129,
+        "ExcHet": 5130,
+        "ExcHet;LOW_VQSLOD": 5085
+      },
+      "site_counts": {
+        "pass_snp_sites": 1828994,
+        "polymorphic_snp_sites": 1828994,
+        "polymorphic_snp_sites_high_call": 1630459,
+        "biallelic_polymorphic_snp_sites": 1806574
+      },
+      "elapsed_seconds": 113.97
+    },
+    {
+      "chromosome": "chr19",
+      "input_file": "D:\\HGDP\\hgdp_wgs.20190516.full.chr19.vcf.gz",
+      "input_size_bytes": 8351915830,
+      "reference": "GRCh38_full_analysis_set_plus_decoy_hla.fa",
+      "chromosome_length_bp": 58617616,
+      "sample_count": 929,
+      "sample_ids_sha256": "f34fd01418d7bd64dd838b6cf66cabc7fefde709c6fc1897f612a543c54c7244",
+      "records": {
+        "records_scanned": 1759281,
+        "pass_snp_records": 1454184,
+        "audited_records": 100
+      },
+      "filter_record_counts": {
+        "PASS": 1630877,
+        "LOW_VQSLOD": 118366,
+        "ExcHet": 5112,
+        "ExcHet;LOW_VQSLOD": 4926
+      },
+      "site_counts": {
+        "pass_snp_sites": 1454184,
+        "polymorphic_snp_sites": 1454184,
+        "polymorphic_snp_sites_high_call": 1264709,
+        "biallelic_polymorphic_snp_sites": 1436599
+      },
+      "elapsed_seconds": 100.35
+    },
+    {
+      "chromosome": "chr20",
+      "input_file": "D:\\HGDP\\hgdp_wgs.20190516.full.chr20.vcf.gz",
+      "input_size_bytes": 8239496788,
+      "reference": "GRCh38_full_analysis_set_plus_decoy_hla.fa",
+      "chromosome_length_bp": 64444167,
+      "sample_count": 929,
+      "sample_ids_sha256": "f34fd01418d7bd64dd838b6cf66cabc7fefde709c6fc1897f612a543c54c7244",
+      "records": {
+        "records_scanned": 1820421,
+        "pass_snp_records": 1516428,
+        "audited_records": 100
+      },
+      "filter_record_counts": {
+        "PASS": 1672920,
+        "LOW_VQSLOD": 114673,
+        "ExcHet;LOW_VQSLOD": 26368,
+        "ExcHet": 6460
+      },
+      "site_counts": {
+        "pass_snp_sites": 1516428,
+        "polymorphic_snp_sites": 1516428,
+        "polymorphic_snp_sites_high_call": 1333736,
+        "biallelic_polymorphic_snp_sites": 1496320
+      },
+      "elapsed_seconds": 100.61
+    },
+    {
+      "chromosome": "chr21",
+      "input_file": "D:\\HGDP\\hgdp_wgs.20190516.full.chr21.vcf.gz",
+      "input_size_bytes": 4902591920,
+      "reference": "GRCh38_full_analysis_set_plus_decoy_hla.fa",
+      "chromosome_length_bp": 46709983,
+      "sample_count": 929,
+      "sample_ids_sha256": "f34fd01418d7bd64dd838b6cf66cabc7fefde709c6fc1897f612a543c54c7244",
+      "records": {
+        "records_scanned": 1086522,
+        "pass_snp_records": 900498,
+        "audited_records": 100
+      },
+      "filter_record_counts": {
+        "PASS": 998016,
+        "LOW_VQSLOD": 70008,
+        "ExcHet": 7285,
+        "ExcHet;LOW_VQSLOD": 11213
+      },
+      "site_counts": {
+        "pass_snp_sites": 900498,
+        "polymorphic_snp_sites": 900498,
+        "polymorphic_snp_sites_high_call": 750698,
+        "biallelic_polymorphic_snp_sites": 889239
+      },
+      "elapsed_seconds": 59.86
+    },
+    {
+      "chromosome": "chr22",
+      "input_file": "D:\\HGDP\\hgdp_wgs.20190516.full.chr22.vcf.gz",
+      "input_size_bytes": 5483383004,
+      "reference": "GRCh38_full_analysis_set_plus_decoy_hla.fa",
+      "chromosome_length_bp": 50818468,
+      "sample_count": 929,
+      "sample_ids_sha256": "f34fd01418d7bd64dd838b6cf66cabc7fefde709c6fc1897f612a543c54c7244",
+      "records": {
+        "records_scanned": 1185008,
+        "pass_snp_records": 966815,
+        "audited_records": 100
+      },
+      "filter_record_counts": {
+        "PASS": 1068634,
+        "LOW_VQSLOD": 92346,
+        "ExcHet;LOW_VQSLOD": 17320,
+        "ExcHet": 6708
+      },
+      "site_counts": {
+        "pass_snp_sites": 966815,
+        "polymorphic_snp_sites": 966815,
+        "polymorphic_snp_sites_high_call": 780657,
+        "biallelic_polymorphic_snp_sites": 952750
+      },
+      "elapsed_seconds": 66.33
+    }
+  ]
+}

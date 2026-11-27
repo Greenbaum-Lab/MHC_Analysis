@@ -1,0 +1,27 @@
+{
+  "chromosome": "chr13",
+  "input_file": "D:\\HGDP\\hgdp_wgs.20190516.full.chr13.vcf.gz",
+  "input_size_bytes": 12160879725,
+  "reference": "GRCh38_full_analysis_set_plus_decoy_hla.fa",
+  "chromosome_length_bp": 114364328,
+  "sample_count": 929,
+  "sample_ids_sha256": "f34fd01418d7bd64dd838b6cf66cabc7fefde709c6fc1897f612a543c54c7244",
+  "records": {
+    "records_scanned": 2813331,
+    "pass_snp_records": 2373445,
+    "audited_records": 100
+  },
+  "filter_record_counts": {
+    "LOW_VQSLOD": 173207,
+    "PASS": 2618399,
+    "ExcHet;LOW_VQSLOD": 13860,
+    "ExcHet": 7865
+  },
+  "site_counts": {
+    "pass_snp_sites": 2373445,
+    "polymorphic_snp_sites": 2373445,
+    "polymorphic_snp_sites_high_call": 2067011,
+    "biallelic_polymorphic_snp_sites": 2341542
+  },
+  "elapsed_seconds": 149.52
+}
