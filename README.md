@@ -17,7 +17,7 @@ The repository provides code for:
 | `README.md` | Overview of the repository and its analysis workflows. |
 | `scripts/` | R scripts for sensitivity analysis, geographic distances, climate extraction, and sociopolitical complexity. |
 | `data/` | Input datasets for the R analyses, described below. |
-| [`MHC_control_regions/`](MHC_control_regions/) | Python scripts, requirements, documentation, and results for matched genomic control selection. |
+| [`MHC_control_regions/`](MHC_control_regions/) | Python scripts, requirements and results for matched genomic control selection. |
 
 ## Input data for the R analyses
 
@@ -84,6 +84,5 @@ Matching uses physical length and SNP count. Both biallelic and multiallelic SNP
 
 **Inputs:** Original HGDP chromosome VCF files named `hgdp_wgs.20190516.full.chr1.vcf.gz` through `hgdp_wgs.20190516.full.chr22.vcf.gz`. These must be available locally to run the workflow.
 
-**Outputs:** Target SNP counts, selected control-region coordinates and counts, tables of all candidate windows, histograms in PNG/PDF/SVG formats, and run settings and provenance. Outputs are organized in dated folders under `MHC_control_regions/results/<target>/` by default.
-
-See the [control-region README](MHC_control_regions/README.md) for target coordinates, detailed counting criteria, installation requirements, commands, and output filenames.
+**Outputs:** Target SNP counts, selected control-region coordinates and counts, tables of all candidate windows, histograms in PNG/PDF/SVG formats, and run settings and provenance. Outputs are organized in dated folders under `MHC_control_regions/results/<target>/`.
+See the [control-region README](MHC_control_regions/README.md) for target coordinates, detailed counting criteria, installation requirements, commands, and outputs.
