@@ -1,12 +1,12 @@
-# Matched genomic control selection for the MHC and its subregions
+# Matched genomic control regions
 
-This package contains the counting, selection, and plotting scripts for the
+This workflow contains the counting, selection, and plotting scripts for the
 whole MHC, MHC-I, MHC-II, and MHC-III. Each target is selected with the same
 command, changing the `--target` value.
 
 ## Target regions
 
-All coordinates are GRCh38, chromosome 6, 1-based inclusive.
+All coordinates are GRCh38, chromosome 6.
 
 | Target option | Region | Start | End | Window length (bp) |
 | --- | --- | ---: | ---: | ---: |
@@ -41,7 +41,7 @@ scans can take hours. Run individual commands as needed. Expected input names
 are `hgdp_wgs.20190516.full.chr1.vcf.gz` through
 `hgdp_wgs.20190516.full.chr22.vcf.gz`.
 
-Each execution creates a dated folder inside `results/<target>/`. An optional
+Each execution creates a folder inside `results/<target>/`. An optional
 `--outdir` can specify another new output folder.
 
 ## Counting and selection
@@ -51,11 +51,9 @@ REF and every ALT must be distinct single A/C/G/T bases, and at least two
 alleles must be observed in the cohort. Both biallelic and multiallelic SNPs
 qualify, with each position counted once. Indels and mixed SNP–indel records are excluded.
 
-Every eligible window whose SNP count is within ±10% of the freshly calculated target count is retained. 
+Every eligible window whose SNP count is within ±10% of the calculated target count is retained. 
 
-Cohort allele counts come from INFO/AC and INFO/AN. 
-Control selection uses `polymorphic_snp_sites`. Matching uses
-physical length and SNP count.
+Control selection uses `polymorphic_snp_sites`. 
 
 ## Outputs per target
 
@@ -63,15 +61,14 @@ In the filenames below, replace `<target>` with MHC, MHCI, MHCII, or MHCIII.
 
 | File | Contents |
 | --- | --- |
-| `<target>_target_SNP_count.csv` | Target coordinates, freshly calculated count, matching limits, and number of selected controls. |
+| `<target>_target_SNP_count.csv` | Target coordinates, SNP counts., limits, and number of selected controls. |
 | `<target>_matched_control_regions.csv` | Selected control coordinates and SNP counts. |
 | `<target>_all_window_SNP_counts.csv` | All tiled windows, SNP counts, and eligibility/matching flags. |
 | `snp_count_histogram_PASS.png`, `.pdf`, `.svg` | Histogram for the chosen target, with its target count and matching range. |
 | `<target>_regions_above_200000_SNPs.csv` | Eligible windows beyond the displayed histogram range. |
 | `run_summary.json` and `provenance` | Actual run settings, source metadata, and chromosome count summaries. |
 
-The CSV tables open in Excel. Each histogram is saved inside its own target's
-dated results folder.
+Each histogram is saved inside its own target's results folder.
 
 ## Script roles
 
